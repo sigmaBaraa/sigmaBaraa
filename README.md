@@ -38,6 +38,7 @@ Co-founded **[HASKA](https://haska.tech)** within a 5-member team, embedding sec
 
 - **[eJPT Study Notes](https://github.com/sigmaBaraa/ejpt-study-notes):** Structured penetration testing notes, service enumeration references, and assessment methodologies for eJPT / eJPTv2.
 - **[Albaraa Accounts Management](https://github.com/sigmaBaraa/albaraa-accounts-management):** Arabic RTL Laravel 12 financial and contract-accounting web application featuring transactional validation, audit logging, Excel/CSV exports, and automated tests.
+- **[Store Control](https://github.com/sigmaBaraa/store-control-public):** Sanitized store-operations platform combining a Telegram bot and FastAPI web admin panel (PostgreSQL/SQLite) with PBKDF2 authentication, signed sessions, audit logs, and Excel/CSV exports.
 
 ## Technical Skills
 
