@@ -17,12 +17,14 @@ I am a Cybersecurity Professional working across offensive security, security op
 
 ## [Cybersecurity Portfolio](https://github.com/sigmaBaraa/cybersecurity-portfolio)
 
-Public technical archive of original forensic, SOC, threat intelligence, and malware reverse-engineering investigations:
+Public technical archive of sanitized penetration testing, security monitoring, SOC, digital/network forensics, threat intelligence, malware reverse-engineering, risk management, and network engineering reports:
 
-- **SOC Investigations:** [Windows Event Log (EVTX) Forensic Investigation](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/soc-investigations/windows-evtx-forensic-investigation)
-- **Digital & Network Forensics:** [Windows Memory Forensics](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/digital-forensics/windows-memory-forensics) · [Network Case 5 (Miuref/Boaxxe C2)](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/digital-forensics/network-forensics-case5-miuref-delivery) · [Network Case 6 (LokiBot SMB & HTTP C2)](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/digital-forensics/network-forensics-case6-lokibot-smb-c2) · [Network Case 7 (Mole Delivery Chain)](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/digital-forensics/network-forensics-case7-mole-delivery)
-- **Threat Intelligence:** [Lazarus Group (`G0032`) Threat Profile](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/threat-intelligence/lazarus-group-threat-profile) · [Fake Windows 11 Downloads Campaign](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/threat-intelligence/fake-windows11-downloads-campaign)
-- **Malware Analysis:** [RustyBuer Loader Reverse Engineering](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/malware-analysis/rustybuer-loader-analysis)
+- **Penetration Testing:** [Black-Box Security Assessment](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/penetration-testing/black-box-penetration-testing) · [Mobile & E-Wallet API Security Assessment](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/penetration-testing/mobile-api-ewallet-assessment)
+- **SOC & Security Monitoring:** [Windows EVTX Forensic Investigation](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/soc-investigations/windows-evtx-forensic-investigation) · [Windows Event Log IR (Hayabusa)](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/soc-investigations/windows-event-log-ir-hayabusa) · [Suricata & Elastic Stack NSM](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/security-monitoring/suricata-elastic-stack-monitoring)
+- **Digital & Network Forensics:** [Windows Memory Forensics](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/digital-forensics/windows-memory-forensics) · [Network Cases 5–7](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/digital-forensics) · [Disguised HTTP Payload Traffic Analysis](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/digital-forensics/network-traffic-analysis-http-payload)
+- **Threat Intelligence:** [Lazarus Group (`G0032`)](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/threat-intelligence/lazarus-group-threat-profile) · [Fake Windows 11 Downloads Campaign](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/threat-intelligence/fake-windows11-downloads-campaign)
+- **Malware Analysis:** [RustyBuer Loader (`6.exe`)](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/malware-analysis/rustybuer-loader-analysis) · [Stage-0 Dropper & Injector (`werflt.exe`)](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/malware-analysis/werflt-stage0-dropper-injector)
+- **Risk Management & Network Engineering:** [stc Group Cybersecurity Risk Assessment](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/risk-management/stc-cybersecurity-risk-assessment) · [Foody Enterprise Network Design](https://github.com/sigmaBaraa/cybersecurity-portfolio/tree/main/network-engineering/foody-enterprise-network-design)
 
 ## HASKA — Collaborative Projects
 
@@ -37,6 +39,7 @@ Co-founded **[HASKA](https://haska.tech)** within a 5-member team, embedding sec
 ## Selected Public Repositories
 
 - **[eJPT Study Notes](https://github.com/sigmaBaraa/ejpt-study-notes):** Structured penetration testing notes, service enumeration references, and assessment methodologies for eJPT / eJPTv2.
+- **[ICCA Study Notes](https://github.com/sigmaBaraa/icca-study-notes):** INE Certified Cloud Associate (ICCA) study guide covering cloud architecture, multi-cloud services (AWS, Azure, GCP), identity management, networking, and cloud security.
 - **[Albaraa Accounts Management](https://github.com/sigmaBaraa/albaraa-accounts-management):** Arabic RTL Laravel 12 financial and contract-accounting web application featuring transactional validation, audit logging, Excel/CSV exports, and automated tests.
 - **[Store Control](https://github.com/sigmaBaraa/store-control-public):** Sanitized store-operations platform combining a Telegram bot and FastAPI web admin panel (PostgreSQL/SQLite) with PBKDF2 authentication, signed sessions, audit logs, and Excel/CSV exports.
 
@@ -60,4 +63,3 @@ Co-founded **[HASKA](https://haska.tech)** within a 5-member team, embedding sec
 - **1st in Class (3rd & 4th Year)** — B.Sc. in Cybersecurity in Engineering and Technology, Ar-Rasheed Smart University (`2022 – 2026`)
 - **#1 in Yemen (Monthly Leaderboard)** — TryHackMe, with **100+ practical labs** completed across TryHackMe and Hack The Box
 - **DeepSafer Cybersecurity Internship** — 160-hour intensive program covering alert triage, PCAP analysis, DFIR, malware analysis, and CTI (`Nov. 2026`)
-- **Applied E-Wallet Security Assessments** — Black-box penetration testing across 5 e-wallet platforms with PoC exploits and remediation reporting (`2026`)
